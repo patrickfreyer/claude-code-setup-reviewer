@@ -2,6 +2,8 @@
 
 A comprehensive audit skill for [Claude Code](https://claude.ai/code) that reviews your entire configuration and produces a scored health report with actionable recommendations.
 
+![Demo: 10 parallel agents auditing a Claude Code setup](DemoScreenshot.png)
+
 ## What it does
 
 Dispatches **10 parallel review agents**, each specialized in one area of your Claude Code setup, then synthesizes all findings into a single report with a health score, maturity rating, and prioritized action items.
